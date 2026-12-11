@@ -1,6 +1,6 @@
 # bilibili-cover
 
-An agent skill (Claude Code and other [skills](https://skills.sh)-compatible agents) that fetches the full-resolution cover image of a Bilibili video from a `b23.tv` short link or a `bilibili.com/video/BV...` link.
+An agent skill for [skills](https://skills.sh)-compatible agents that fetches the full-resolution cover image of a Bilibili video from a `b23.tv` short link or a `bilibili.com/video/BV...` link.
 
 It resolves the short link, reads the cover URL from Bilibili's public video API, downloads it with the `Referer` header the CDN requires, and checks the real resolution with `file`. No API key is needed.
 
